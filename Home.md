@@ -1,4 +1,5 @@
-Welcome to the Git-Project wiki!
+### Welcome to the Git-Project wiki!
+
 
 ![Git Branches Diagram](https://user-images.githubusercontent.com/66490235/200473611-361fafb7-51eb-4c33-b1ed-b3cfe350ef9e.jpg)
 
